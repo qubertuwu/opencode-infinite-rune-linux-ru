@@ -1,0 +1,15 @@
+# Артефакты сборки
+_dist/
+_stage/
+app/
+*.tar.gz
+*.tar.xz
+*.deb
+*.rpm
+*.pkg.tar.zst
+SHA256SUMS
+!icons/*.png
+*~
+*.swp
+__pycache__/
+*.pyc
